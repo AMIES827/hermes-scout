@@ -6,7 +6,7 @@ All notable changes to this project are documented here. The format follows
 
 ## [Unreleased]
 
-## [0.7.0] - 2026-12-23
+## [0.7.0] - 2026-12-28
 
 ### Added
 
@@ -15,6 +15,13 @@ All notable changes to this project are documented here. The format follows
   (MMR) over the best `4 × top_k` candidates, so near-duplicate chunks no longer crowd out
   different passages. Scores are unchanged: still each passage's similarity to the query.
   `keyword` ranking ignores it (#37, #38).
+
+### Fixed
+
+- In the command line, a result from a PDF, Word, Excel, PowerPoint or OpenDocument file showed
+  only its `[page N]`, `[slide N]` or `[sheet Name]` line under the file path, because that marker
+  is the passage's first line. The preview now keeps the marker and the line after it, so it says
+  both where the passage is and what it says (#45).
 
 ## [0.6.0] - 2026-11-29
 
